@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="C:\Users\m studies\Documents\HTML\htmlpage.registrantion.html" Link="htmlpage.registrantion.html" />
+    <Content Include="C:\Users\m studies\Documents\HTML\htmlpage.registrantion1.html" Link="htmlpage.registrantion1.html" />
+  </ItemGroup>
+
+</Project>
